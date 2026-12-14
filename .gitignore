@@ -1,0 +1,42 @@
+# Python caches and virtual environments
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Local environment and secrets
+.env
+.env.*
+!.env.example
+
+# JavaScript dependencies and generated output
+node_modules/
+dist/
+build/
+coverage/
+playwright-report/
+test-results/
+
+# Local logs and packet captures
+*.log
+packet_logs.csv
+*.pcap
+*.pcapng
+
+# Operating-system files
+.DS_Store
+Thumbs.db
+# Python generated metadata
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# AI coding tool temporary files
+.github/modernize/.memory/
+.github/modernize/.runtime/
+
+# Local databases
+*.db
+*.sqlite
+*.sqlite3

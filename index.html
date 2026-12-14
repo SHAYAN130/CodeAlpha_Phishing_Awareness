@@ -1,0 +1,80 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PhishAware - Cybersecurity Awareness</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <header>
+        <h2>Phish<span>Aware</span></h2>
+        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-navigation" aria-label="Open navigation">
+            <span></span><span></span><span></span>
+        </button>
+        <nav id="primary-navigation" aria-label="Main navigation">
+            <a href="#home">Home</a>
+            <a href="#learn">Learn</a>
+            <a href="#threats">Threats</a>
+            <a href="#protection">Protection</a>
+            <a href="#quiz">Quiz</a>
+        </nav>
+    </header>
+
+    <section class="hero" id="home">
+        <p>YOUR DIGITAL SAFETY STARTS HERE</p>
+        <h1>Think Before You Click.<br>
+        <span>Stay Cyber Safe.</span></h1>
+
+        <p>Learn how to identify phishing attacks and protect your personal information online.</p>
+
+        <a href="#learn" class="btn">Start Learning</a>
+        <a href="#quiz" class="btn outline">Take Quiz</a>
+    </section>
+
+    <section id="learn">
+        <h2>Learn About Phishing</h2>
+        <p>Understand how phishing attacks work and how to recognize suspicious messages.</p>
+    </section>
+
+    <section id="threats">
+        <h2>Common Phishing Threats</h2>
+        <p>Email phishing, SMS phishing and fake websites.</p>
+    </section>
+
+    <section id="protection">
+        <h2>Protect Yourself Online</h2>
+        <p>Use strong passwords, enable two-factor authentication and verify suspicious links.</p>
+    </section>
+
+    <section id="quiz">
+        <h2>Test Your Knowledge</h2>
+        <p>Are you ready to test your phishing awareness?</p>
+        <button id="start-quiz" type="button">Start Quiz</button>
+        <div class="quiz-app" id="quiz-app" hidden>
+            <div class="quiz-card-heading">
+                <span>PHISHING AWARENESS QUIZ</span>
+                <span id="quiz-counter">Question 1 of 10</span>
+            </div>
+            <div class="progress-track" id="quiz-progress" role="progressbar" aria-label="Quiz progress" aria-valuemin="0" aria-valuemax="10" aria-valuenow="0">
+                <span id="quiz-progress-fill"></span>
+            </div>
+            <div id="quiz-content"></div>
+            <div class="quiz-controls" id="quiz-controls">
+                <button id="check-answer" type="button" disabled>Check answer &rarr;</button>
+            </div>
+            <div class="quiz-result" id="quiz-result" tabindex="-1" hidden></div>
+        </div>
+    </section>
+
+    <footer>
+        <h2>PhishAware</h2>
+        <p>Building a safer digital world through awareness.</p>
+        <p>&copy; <span id="current-year">2026</span> PhishAware</p>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
